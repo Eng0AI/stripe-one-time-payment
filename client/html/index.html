@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Stripe One-Time Payment</title>
+    <meta name="description" content="Accept one-time payments with Stripe Checkout" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <div class="sr-root">
+      <div class="sr-main">
+        <section class="container">
+          <div>
+            <h1>Single Product</h1>
+            <h4>Purchase a product with Stripe Checkout</h4>
+            <div class="pasha-image">
+              <img
+                src="https://picsum.photos/280/320?random=1"
+                width="140"
+                height="160"
+                alt="Product image"
+              />
+            </div>
+          </div>
+
+          <form action="/create-checkout-session" method="POST">
+            <div class="quantity-setter">
+              <button
+                class="increment-btn"
+                type="button"
+                id="subtract"
+                name="subtract"
+                disabled
+              >
+                -
+              </button>
+              <input
+                type="number"
+                id="quantity"
+                name="quantity"
+                value="1"
+                min="1"
+                max="10"
+              />
+              <button
+                class="increment-btn"
+                type="button"
+                id="add"
+                name="add"
+              >
+                +
+              </button>
+            </div>
+            <button id="submit" type="submit">Buy</button>
+          </form>
+          <div class="sr-field-error" id="error-message"></div>
+        </section>
+      </div>
+
+      <div class="sr-content">
+        <div class="pasha-image-stack">
+          <img
+            src="https://picsum.photos/280/320?random=2"
+            width="140"
+            height="160"
+            alt="Decorative image"
+          />
+          <img
+            src="https://picsum.photos/280/320?random=3"
+            width="140"
+            height="160"
+            alt="Decorative image"
+          />
+          <img
+            src="https://picsum.photos/280/320?random=4"
+            width="140"
+            height="160"
+            alt="Decorative image"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
