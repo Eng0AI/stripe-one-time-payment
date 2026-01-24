@@ -13,18 +13,52 @@
     <div class="sr-root">
       <div class="sr-main">
         <div class="sr-payment-summary completed-view">
-          <h1>Your payment succeeded</h1>
-          <h4>View CheckoutSession response:</h4>
+          <div class="success-icon">&#10003;</div>
+          <h1>Payment Successful!</h1>
+          <p id="status-message">Verifying your order...</p>
         </div>
-        <div class="sr-section completed-view">
-          <div class="sr-callout">
-            <pre id="session-data">Loading...</pre>
+
+        <div class="sr-section completed-view" id="order-details" style="display: none;">
+          <div class="order-card">
+            <h3>Order Details</h3>
+            <div class="order-row">
+              <span class="label">Order ID:</span>
+              <span class="value" id="order-id">-</span>
+            </div>
+            <div class="order-row">
+              <span class="label">Product:</span>
+              <span class="value" id="order-product">-</span>
+            </div>
+            <div class="order-row">
+              <span class="label">Quantity:</span>
+              <span class="value" id="order-quantity">-</span>
+            </div>
+            <div class="order-row">
+              <span class="label">Total:</span>
+              <span class="value" id="order-total">-</span>
+            </div>
+            <div class="order-row">
+              <span class="label">Email:</span>
+              <span class="value" id="order-email">-</span>
+            </div>
+            <div class="order-row">
+              <span class="label">Status:</span>
+              <span class="value status-badge" id="order-status">-</span>
+            </div>
           </div>
         </div>
+
+        <div class="sr-section completed-view" id="error-section" style="display: none;">
+          <div class="sr-callout error">
+            <p id="error-message">An error occurred</p>
+          </div>
+        </div>
+
         <div class="sr-section completed-view">
-          <button onclick="window.location.href = '/'">Restart demo</button>
+          <button onclick="window.location.href = '/'">Continue Shopping</button>
         </div>
       </div>
+
       <div class="sr-content">
         <div class="pasha-image-stack">
           <img

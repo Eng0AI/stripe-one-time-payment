@@ -1,19 +1,15 @@
 {
   "name": "stripe-one-time-payment",
-  "version": "1.0.0",
-  "description": "Accept one-time payments with Stripe Checkout - no webhook required",
-  "main": "server/server.js",
+  "version": "2.0.0",
+  "description": "Accept one-time payments with Stripe Checkout and Turso database - Netlify Functions",
   "scripts": {
-    "start": "node server/server.js",
-    "dev": "node server/server.js",
-    "build": "echo 'No build step required'"
+    "dev": "netlify dev",
+    "build": "echo 'No build required - static HTML + Netlify Functions'"
   },
-  "keywords": ["stripe", "checkout", "payments", "eng0"],
+  "keywords": ["stripe", "checkout", "payments", "netlify", "turso", "database"],
   "author": "Eng0AI",
   "license": "MIT",
-  "dependencies": {
-    "dotenv": "^16.4.5",
-    "express": "^4.21.1",
-    "stripe": "^17.3.1"
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
   }
 }

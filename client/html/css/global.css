@@ -269,6 +269,89 @@ code, pre {
   }
 }
 
+/* Price Display */
+.price {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--headline-color);
+  margin-top: 16px;
+}
+
+/* Success Page */
+.success-icon {
+  width: 60px;
+  height: 60px;
+  background: #28a745;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 32px;
+  margin: 0 auto 20px;
+}
+
+/* Order Card */
+.order-card {
+  background: white;
+  border: 1px solid var(--gray-border);
+  border-radius: var(--radius);
+  padding: 24px;
+  max-width: 400px;
+}
+
+.order-card h3 {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--gray-border);
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--gray-offset);
+}
+
+.order-row:last-child {
+  border-bottom: none;
+}
+
+.order-row .label {
+  color: var(--gray-light);
+  font-size: 14px;
+}
+
+.order-row .value {
+  font-weight: 500;
+  color: var(--headline-color);
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.status-paid {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+/* Error Callout */
+.sr-callout.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
 /* Responsive */
 @media (max-width: 720px) {
   .sr-root {

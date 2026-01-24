@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/global.css" />
-    <script src="https://js.stripe.com/v3/"></script>
     <script src="index.js" defer></script>
   </head>
   <body>
@@ -15,48 +14,48 @@
       <div class="sr-main">
         <section class="container">
           <div>
-            <h1>Single Product</h1>
-            <h4>Purchase a product with Stripe Checkout</h4>
+            <h1 id="product-name">Sample Product</h1>
+            <h4 id="product-description">Purchase a product with Stripe Checkout</h4>
             <div class="pasha-image">
               <img
+                id="product-image"
                 src="https://picsum.photos/280/320?random=1"
                 width="140"
                 height="160"
                 alt="Product image"
               />
             </div>
+            <p class="price" id="product-price">Loading...</p>
           </div>
 
-          <form action="/create-checkout-session" method="POST">
-            <div class="quantity-setter">
-              <button
-                class="increment-btn"
-                type="button"
-                id="subtract"
-                name="subtract"
-                disabled
-              >
-                -
-              </button>
-              <input
-                type="number"
-                id="quantity"
-                name="quantity"
-                value="1"
-                min="1"
-                max="10"
-              />
-              <button
-                class="increment-btn"
-                type="button"
-                id="add"
-                name="add"
-              >
-                +
-              </button>
-            </div>
-            <button id="submit" type="submit">Buy</button>
-          </form>
+          <div class="quantity-setter">
+            <button
+              class="increment-btn"
+              type="button"
+              id="subtract"
+              name="subtract"
+              disabled
+            >
+              -
+            </button>
+            <input
+              type="number"
+              id="quantity"
+              name="quantity"
+              value="1"
+              min="1"
+              max="10"
+            />
+            <button
+              class="increment-btn"
+              type="button"
+              id="add"
+              name="add"
+            >
+              +
+            </button>
+          </div>
+          <button id="checkout-btn" type="button" disabled>Loading...</button>
           <div class="sr-field-error" id="error-message"></div>
         </section>
       </div>

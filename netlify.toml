@@ -1,0 +1,11 @@
+[build]
+  publish = "client/html"
+  command = "echo 'No build required'"
+
+[functions]
+  directory = "netlify/functions"
+
+[dev]
+  publish = "client/html"
+  port = 8888
+  autoLaunch = false
